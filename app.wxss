@@ -1,0 +1,14 @@
+@import './styles/tokens.wxss';
+
+page {
+  width: 100%;
+  /* Shell tabs (plaza/inventory/diary/settings) need native page scroll.
+     Build page locks scrolling via disableScroll + its own 100vh wrapper. */
+  height: auto;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--mega-window);
+  overflow: visible;
+  color: var(--mega-ink-soft);
+}
